@@ -1,0 +1,1 @@
+console.log("Ahmed's Syndicate Website Loaded");
